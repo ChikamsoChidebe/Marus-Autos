@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Cars - Marus Autos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><a href="index.html" style="color: white; text-decoration: none;">MARUS AUTOS</a></h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="cars.html" class="nav-link">Cars</a>
+                <a href="rental.html" class="nav-link">Rental</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Car Collection</h1>
+            <p>Find your perfect vehicle</p>
+        </div>
+    </section>
+
+    <section class="cars-page">
+        <div class="container">
+            <div class="filter-section">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Cars</button>
+                    <button class="filter-btn" data-filter="new">New</button>
+                    <button class="filter-btn" data-filter="used">Used</button>
+                    <button class="filter-btn" data-filter="luxury">Luxury</button>
+                </div>
+            </div>
+            <div class="cars-grid" id="cars-grid-page">
+                <!-- Cars loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Marus Autos. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/2349163641325" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Extended car data for cars page
+        const extendedCars = [
+            {id: 1, name: 'Toyota Camry 2020', condition: 'used', category: 'sedan', price: '₦8,500,000', image: 'https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'},
+            {id: 2, name: 'Mercedes Benz C300 2021', condition: 'new', category: 'luxury', price: '₦25,000,000', image: 'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'},
+            {id: 3, name: 'BMW X5 2019', condition: 'used', category: 'luxury', price: '₦18,000,000', image: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'},
+            {id: 4, name: 'Lexus ES 350 2022', condition: 'new', category: 'luxury', price: '₦22,000,000', image: 'https://images.unsplash.com/photo-1563720223185-11003d516935?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'},
+            {id: 5, name: 'Honda Accord 2018', condition: 'used', category: 'sedan', price: '₦6,800,000', image: 'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'},
+            {id: 6, name: 'Audi A4 2021', condition: 'new', category: 'luxury', price: '₦28,000,000', image: 'https://images.unsplash.com/photo-1544636331-e26879cd4d9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'},
+            {id: 7, name: 'Toyota Corolla 2019', condition: 'used', category: 'sedan', price: '₦5,200,000', image: 'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'},
+            {id: 8, name: 'BMW 3 Series 2022', condition: 'new', category: 'luxury', price: '₦30,000,000', image: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'},
+            {id: 9, name: 'Honda CR-V 2020', condition: 'used', category: 'suv', price: '₦12,000,000', image: 'https://images.unsplash.com/photo-1494976688153-d4d4c0d4c1f0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'}
+        ];
+
+        function renderCarsPage(carsToShow = extendedCars) {
+            const carsGrid = document.getElementById('cars-grid-page');
+            carsGrid.innerHTML = '';
+
+            carsToShow.forEach(car => {
+                const carCard = document.createElement('div');
+                carCard.className = 'car-card';
+                carCard.innerHTML = `
+                    <div class="car-image" style="background-image: url('${car.image}'); background-size: cover; background-position: center;">
+                        <div class="car-overlay"></div>
+                    </div>
+                    <div class="car-info">
+                        <span class="car-badge">${car.condition.toUpperCase()}</span>
+                        <h3>${car.name}</h3>
+                        <p class="car-price">${car.price}</p>
+                        <a href="https://wa.me/2349163641325?text=I'm interested in ${car.name}" class="cta-btn" style="margin-top: 1rem; display: inline-flex;">
+                            <i class="fab fa-whatsapp"></i> Enquire via WhatsApp
+                        </a>
+                    </div>
+                `;
+                carsGrid.appendChild(carCard);
+            });
+        }
+
+        // Filter functionality
+        document.querySelectorAll('.filter-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                const filter = button.getAttribute('data-filter');
+                let filteredCars = extendedCars;
+
+                if (filter !== 'all') {
+                    filteredCars = extendedCars.filter(car => 
+                        car.condition === filter || car.category === filter
+                    );
+                }
+
+                renderCarsPage(filteredCars);
+            });
+        });
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            renderCarsPage();
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

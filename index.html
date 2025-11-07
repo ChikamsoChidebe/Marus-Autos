@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marus Autos - Riding to your expectations</title>
+    <meta name="description" content="Buy cars in Nigeria, affordable used cars, car rental services Nigeria. Marus Autos dealership - Order cars via WhatsApp">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><a href="index.html" style="color: white; text-decoration: none;">MARUS AUTOS</a></h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="cars.html" class="nav-link">Cars</a>
+                <a href="rental.html" class="nav-link">Rental</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slider -->
+    <section id="home" class="hero-slider">
+        <div class="slider-container">
+            <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1 class="hero-title">MARUS AUTOS</h1>
+                    <p class="hero-subtitle">Riding to your expectations</p>
+                    <div class="hero-features">
+                        <div class="feature-item">
+                            <i class="fas fa-car"></i>
+                            <span>Premium Cars</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Trusted Dealer</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-handshake"></i>
+                            <span>Best Prices</span>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="https://wa.me/2349163641325" class="cta-btn primary">
+                            <i class="fab fa-whatsapp"></i> Order via WhatsApp
+                        </a>
+                        <a href="cars.html" class="cta-btn secondary">
+                            <i class="fas fa-eye"></i> View Cars
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1 class="hero-title">LUXURY COLLECTION</h1>
+                    <p class="hero-subtitle">Mercedes • BMW • Lexus • Audi</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <h3>500+</h3>
+                            <p>Cars Sold</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100%</h3>
+                            <p>Satisfaction</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>24/7</h3>
+                            <p>Support</p>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="https://wa.me/2349163641325" class="cta-btn primary">
+                            <i class="fab fa-whatsapp"></i> Get Quote
+                        </a>
+                        <a href="about.html" class="cta-btn secondary">
+                            <i class="fas fa-info-circle"></i> Learn More
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1 class="hero-title">CAR RENTAL</h1>
+                    <p class="hero-subtitle">Flexible rental solutions for every need</p>
+                    <div class="rental-options">
+                        <div class="rental-option">
+                            <i class="fas fa-calendar-day"></i>
+                            <span>Daily Rentals</span>
+                        </div>
+                        <div class="rental-option">
+                            <i class="fas fa-calendar-week"></i>
+                            <span>Weekly Deals</span>
+                        </div>
+                        <div class="rental-option">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Monthly Plans</span>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="https://wa.me/2349163641325" class="cta-btn primary">
+                            <i class="fab fa-whatsapp"></i> Rent Now
+                        </a>
+                        <a href="rental.html" class="cta-btn secondary">
+                            <i class="fas fa-key"></i> View Fleet
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slider Navigation -->
+        <div class="slider-nav">
+            <button class="nav-btn prev" onclick="changeSlide(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="nav-btn next" onclick="changeSlide(1)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        
+        <!-- Slider Dots -->
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+        
+        <!-- Hero Contact Info -->
+        <div class="hero-contact">
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>09163641325 / 08145409181</span>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>Marvelousuzoma2000@gmail.com</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Who We Are</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <i class="fas fa-car"></i>
+                    <h3>All Car Types</h3>
+                    <p>We deal on all types of cars like Benz, Lexus, Toyota, BMW, etc.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-tags"></i>
+                    <h3>Affordable Prices</h3>
+                    <p>We sell both new and used cars at affordable prices.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-key"></i>
+                    <h3>Rental Services</h3>
+                    <p>We also offer car rental services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cars Section -->
+    <section id="cars" class="cars">
+        <div class="container">
+            <h2 class="section-title">Our Cars</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="new">New</button>
+                <button class="filter-btn" data-filter="used">Used</button>
+                <button class="filter-btn" data-filter="luxury">Luxury</button>
+            </div>
+            <div class="cars-grid" id="cars-grid">
+                <!-- Cars will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Rental Section -->
+    <section id="rental" class="rental">
+        <div class="container">
+            <h2 class="section-title">Car Rental Services</h2>
+            <div class="rental-content">
+                <div class="rental-info">
+                    <h3>Flexible Rental Options</h3>
+                    <ul>
+                        <li>Daily, Weekly, Monthly rentals</li>
+                        <li>Airport pickup/drop-off</li>
+                        <li>Well-maintained vehicles</li>
+                        <li>Competitive rates</li>
+                    </ul>
+                    <a href="https://wa.me/2349163641325" class="cta-btn">
+                        <i class="fab fa-whatsapp"></i> Rent Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>09163641325 / 08145409181</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>Marvelousuzoma2000@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/2349163641325">Chat with us</a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Marus Autos. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/2349163641325" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
